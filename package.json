@@ -5,7 +5,12 @@
 	"type": "module",
 	"cloudflare": {
 		"label": "Agentic Inbox",
-		"products": ["Workers", "Durable Objects", "R2", "Workers AI"],
+		"products": [
+			"Workers",
+			"Durable Objects",
+			"R2",
+			"Workers AI"
+		],
 		"bindings": {
 			"DOMAINS": {
 				"description": "Your domain with [Email Routing](https://developers.cloudflare.com/email-routing/) enabled (e.g. `example.com`). After deploying, create a catch-all Email Routing rule pointing to this Worker."
@@ -21,8 +26,11 @@
 		"typecheck": "npm run cf-typegen && react-router typegen && tsc -b"
 	},
 	"dependencies": {
-		"@cloudflare/ai-chat": "^0.1.8",
-		"@cloudflare/kumo": "^1.13.0",
+		"@ai-sdk/react": "^4.0.190",
+		"@cloudflare/ai-chat": "^0.12.3",
+		"@cloudflare/kumo": "^1.19.0",
+		"@modelcontextprotocol/sdk": "1.32.2",
+		"@modelcontextprotocol/server": "2.4.0",
 		"@phosphor-icons/react": "^2.1.10",
 		"@tanstack/react-query": "^5.99.0",
 		"@tiptap/extension-color": "3.35.1",
@@ -34,8 +42,8 @@
 		"@tiptap/extension-underline": "3.35.1",
 		"@tiptap/react": "3.35.1",
 		"@tiptap/starter-kit": "3.35.1",
-		"agents": "^0.7.6",
-		"ai": "^6.0.116",
+		"agents": "^0.34.1",
+		"ai": "^7.0.185",
 		"dompurify": "^3.3.3",
 		"drizzle-orm": "^0.45.1",
 		"hono": "^4.7.11",
@@ -47,14 +55,11 @@
 		"react-markdown": "^10.1.0",
 		"react-router": "^7.18.7",
 		"remark-gfm": "^4.0.1",
-		"workers-ai-provider": "^3.1.2",
-		"zod": "^3.25.76",
+		"workers-ai-provider": "^4.0.1",
+		"zod": "^4.6.7",
 		"zustand": "^5.0.12"
 	},
 	"overrides": {
-		"@cloudflare/kumo": {
-			"zod": "$zod"
-		},
 		"@tiptap/core": "3.35.1",
 		"@tiptap/pm": "3.35.1",
 		"@tiptap/extensions": "3.35.1",
